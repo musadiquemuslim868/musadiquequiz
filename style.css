@@ -159,7 +159,10 @@ button.secondary:hover {
     text-transform: capitalize;
     
 }
-
+.blue{
+    color: #007bff;
+    font-weight: bold;
+}
 #answerList {
     list-style: none;
 }

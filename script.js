@@ -127,7 +127,6 @@ function finishQuiz() {
   resultCard.style.boxShadow = "0 8px 20px rgba(0,0,0,0.1)";
   resultCard.innerHTML = `
     <h2>Quiz Result</h2>
-    <p>Teacher: Musadique Muslim</p>
     <p>Name: ${username}</p>
     <p>Subject: ${currentSubject}</p>
     <p>Correct Answers: ${score}</p>
@@ -135,6 +134,7 @@ function finishQuiz() {
     <p>Total Questions: ${total}</p>
     <p>Percentage: ${percentage.toFixed(2)}%</p>
     <p>Status: <span style="color:${status==='Pass'?'green':'red'}">${status}</span></p>
+    <p class="blue">Teacher: Musadique Muslim</p>
   `;
   resultScreen.appendChild(resultCard);
 
